@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --nq-navy: #101629;
+    --nq-indigo-dark: #171D3A;
+    --nq-charcoal: #171A25;
+    --nq-indigo: #655BFA;
+    --nq-blue: #3978F6;
+    --nq-cyan: #35C6DE;
+    --nq-violet: #9A86F8;
+    --nq-white: #FFFFFF;
+    --nq-soft-grey: #F3F5FA;
+    --nq-muted: #929CB3;
+  }
+
+  html {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  }
+
+  .font-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.glass-dark {
+  background: linear-gradient(135deg, rgba(23, 29, 58, 0.78) 0%, rgba(16, 22, 41, 0.88) 100%);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(154, 134, 248, 0.18);
+  box-shadow: 0 20px 50px -12px rgba(6, 10, 24, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-light {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(16, 22, 41, 0.08);
+  box-shadow: 0 18px 45px -18px rgba(16, 22, 41, 0.12);
+}
+
+.nq-hero-bg {
+  background:
+    radial-gradient(circle at 75% 28%, rgba(101, 91, 250, 0.24) 0%, transparent 45%),
+    radial-gradient(circle at 86% 68%, rgba(53, 198, 222, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 18% 82%, rgba(57, 120, 246, 0.14) 0%, transparent 46%),
+    linear-gradient(155deg, #101629 0%, #171D3A 55%, #101629 100%);
+}
+
+.nq-dark-section {
+  background:
+    radial-gradient(circle at 15% 15%, rgba(101, 91, 250, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 85% 85%, rgba(53, 198, 222, 0.12) 0%, transparent 45%),
+    linear-gradient(180deg, #101629 0%, #151B34 50%, #101629 100%);
+}
+
+.nq-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(146, 156, 179, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(146, 156, 179, 0.07) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes floatDelayed {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(6px); }
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.55; transform: scale(1); }
+  50% { opacity: 0.9; transform: scale(1.04); }
+}
+
+@keyframes dashFlow {
+  to { stroke-dashoffset: -36; }
+}
+
+.animate-float-slow {
+  animation: floatSlow 6s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatDelayed 7s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4.5s ease-in-out infinite;
+}
+
+.animate-dash-flow {
+  animation: dashFlow 2.6s linear infinite;
+}
+
+.nq-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.nq-scroll::-webkit-scrollbar-track {
+  background: rgba(16, 22, 41, 0.35);
+}
+.nq-scroll::-webkit-scrollbar-thumb {
+  background: rgba(146, 156, 179, 0.35);
+  border-radius: 9999px;
+}
+.nq-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(101, 91, 250, 0.65);
+}
